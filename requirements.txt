@@ -1,0 +1,8 @@
+argcomplete
+lxml
+owslib>=0.17
+six
+wrapt
+funcsigs
+boltons
+
